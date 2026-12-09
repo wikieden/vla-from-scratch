@@ -1,6 +1,22 @@
 <!doctype html>
 <html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>第 21 章 · 2026 开源 VLA：读一份 config，选一个能微调的模型 · VLA 从零到 π0</title>
+<meta name="description" content="LeRobot 里一下多了 X-VLA、Wall-OSS、LingBot-VLA 2.0、EO-1、EVO1、DM0.5、MolmoAct2、VLA-JEPA、FastWAM 这么多模型，怎么不读论文、只读 config 就看懂它们？各家的&quot;万能插座&quot;有几格？我的显卡能不能微调一个 4B 的 VLA？">
+<link rel="canonical" href="https://wikieden.github.io/vla-from-scratch/lessons/21-open-models-2026.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="第 21 章 · 2026 开源 VLA：读一份 config，选一个能微调的模型 · VLA 从零到 π0">
+<meta property="og:description" content="LeRobot 里一下多了 X-VLA、Wall-OSS、LingBot-VLA 2.0、EO-1、EVO1、DM0.5、MolmoAct2、VLA-JEPA、FastWAM 这么多模型，怎么不读论文、只读 config 就看懂它们？各家的&quot;万能插座&quot;有几格？我的显卡能不能微调一个 4B 的 VLA？">
+<meta property="og:url" content="https://wikieden.github.io/vla-from-scratch/lessons/21-open-models-2026.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/vla-from-scratch/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="第 21 章 · 2026 开源 VLA：读一份 config，选一个能微调的模型 · VLA 从零到 π0">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/vla-from-scratch/og.png">
+<meta name="twitter:title" content="第 21 章 · 2026 开源 VLA：读一份 config，选一个能微调的模型 · VLA 从零到 π0">
+<meta name="twitter:description" content="LeRobot 里一下多了 X-VLA、Wall-OSS、LingBot-VLA 2.0、EO-1、EVO1、DM0.5、MolmoAct2、VLA-JEPA、FastWAM 这么多模型，怎么不读论文、只读 config 就看懂它们？各家的&quot;万能插座&quot;有几格？我的显卡能不能微调一个 4B 的 VLA？">
 <script>(function(){try{var d=document.documentElement,t=localStorage.getItem("ab-theme"),f=localStorage.getItem("ab-fs");if(t)d.dataset.theme=t;if(f)d.dataset.fs=f}catch(e){}})();</script>
 <style>:root{--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",sans-serif;--serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;--mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace}
 :root{--bg:#f7f5ef;--fg:#1c1b19;--mute:#6b665c;--line:#e2dccf;--card:#fffdf8;--acc:#a8432a;--acc2:#2b5f8a;--code:#efebe1;--quote:#f1ece0;--fs:16px}

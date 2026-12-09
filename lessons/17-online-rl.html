@@ -1,6 +1,22 @@
 <!doctype html>
 <html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>第 17 章 · 在线 RL：SimpleVLA-RL，只看成没成，也能把 17% 练到 92% · VLA 从零到 π0</title>
+<meta name="description" content="第 12 章的 Recap 是拿已经录好的数据打&quot;比平时好 / 差&quot;的标签。能不能让 VLA 在仿真里自己一遍遍试、只告诉它&quot;成了 / 没成&quot;，就练出来？GRPO 不要价值网络，优势是怎么算的？为什么一组全成功或全失败的轨迹要扔掉？">
+<link rel="canonical" href="https://wikieden.github.io/vla-from-scratch/lessons/17-online-rl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="第 17 章 · 在线 RL：SimpleVLA-RL，只看成没成，也能把 17% 练到 92% · VLA 从零到 π0">
+<meta property="og:description" content="第 12 章的 Recap 是拿已经录好的数据打&quot;比平时好 / 差&quot;的标签。能不能让 VLA 在仿真里自己一遍遍试、只告诉它&quot;成了 / 没成&quot;，就练出来？GRPO 不要价值网络，优势是怎么算的？为什么一组全成功或全失败的轨迹要扔掉？">
+<meta property="og:url" content="https://wikieden.github.io/vla-from-scratch/lessons/17-online-rl.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/vla-from-scratch/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="第 17 章 · 在线 RL：SimpleVLA-RL，只看成没成，也能把 17% 练到 92% · VLA 从零到 π0">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/vla-from-scratch/og.png">
+<meta name="twitter:title" content="第 17 章 · 在线 RL：SimpleVLA-RL，只看成没成，也能把 17% 练到 92% · VLA 从零到 π0">
+<meta name="twitter:description" content="第 12 章的 Recap 是拿已经录好的数据打&quot;比平时好 / 差&quot;的标签。能不能让 VLA 在仿真里自己一遍遍试、只告诉它&quot;成了 / 没成&quot;，就练出来？GRPO 不要价值网络，优势是怎么算的？为什么一组全成功或全失败的轨迹要扔掉？">
 <script>(function(){try{var d=document.documentElement,t=localStorage.getItem("ab-theme"),f=localStorage.getItem("ab-fs");if(t)d.dataset.theme=t;if(f)d.dataset.fs=f}catch(e){}})();</script>
 <style>:root{--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",sans-serif;--serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;--mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace}
 :root{--bg:#f7f5ef;--fg:#1c1b19;--mute:#6b665c;--line:#e2dccf;--card:#fffdf8;--acc:#a8432a;--acc2:#2b5f8a;--code:#efebe1;--quote:#f1ece0;--fs:16px}
