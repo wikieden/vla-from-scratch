@@ -208,6 +208,9 @@ jupyter lab ch08_pi0.ipynb</code></pre><p>也可以下载后直接用 VS Code �
 </table>
 <p><img alt="一个 Transformer、两套权重" src="../figures/08-pi0-architecture.png" /></p>
 <p><em>图 8-1 · 大脑处理图 + 指令，小脑处理状态和带噪动作，只在 attention 里见面。</em></p>
+<blockquote>
+<p>在模型接线图里把 π0 从系统一路拆到算子：<a href="https://wikieden.github.io/ai-books/io-board/?m=pi0&amp;n=mot">混合 Transformer × 18</a> 点进去能钻到注意力和门控 FFN（Feed-Forward Network：前馈 / 网络）；<a href="https://wikieden.github.io/ai-books/io-board/?m=pi0&amp;n=kv">前缀 KV 缓存</a> 就是第 3 步"大脑算一次"留下来给 10 步去噪反复用的东西。维度对过 openpi 代码。</p>
+</blockquote>
 <h3 id="2-flow-matching">第 2 步：flow matching 怎么把噪声"推"成动作</h3>
 <p><strong>白话类比：雾里找路的导航</strong></p>
 <p>你站在浓雾里一个随机的位置（随机噪声），目的地是"一段好动作"。你看不见目的地，但身边有个导航员（小脑）。每走一小步，导航员看一眼当前位置和画面，告诉你"<strong>往这个方向、这么快</strong>"（速度 <span class="arithmatex">\(v\)</span>）。你照着走 0.1 的距离，再问一次。问 10 次，就走到了。</p>
