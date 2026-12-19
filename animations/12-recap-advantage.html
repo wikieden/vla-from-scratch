@@ -1,6 +1,22 @@
 <!doctype html>
-<html lang="zh"><head><link rel="canonical" href="https://wikieden.github.io/vla-from-scratch/animations/12-recap-advantage.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Recap 优势标签</title><link rel="stylesheet" href="anim.css"></head>
+<html lang="zh"><head><meta name="description" content="Recap 优势标签 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot;：《VLA 从零到 π0》第 12 章 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot;的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<link rel="canonical" href="https://wikieden.github.io/vla-from-scratch/animations/12-recap-advantage.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="Recap 优势标签 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot; · VLA 从零到 π0">
+<meta property="og:description" content="Recap 优势标签 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot;：《VLA 从零到 π0》第 12 章 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot;的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<meta property="og:url" content="https://wikieden.github.io/vla-from-scratch/animations/12-recap-advantage.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/vla-from-scratch/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Recap 优势标签 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot; · VLA 从零到 π0">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/vla-from-scratch/og.png">
+<meta name="twitter:title" content="Recap 优势标签 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot; · VLA 从零到 π0">
+<meta name="twitter:description" content="Recap 优势标签 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot;：《VLA 从零到 π0》第 12 章 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot;的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"Recap 优势标签 · RL 后训练：Recap，告诉模型\"这段做得比平时好\"","url":"https://wikieden.github.io/vla-from-scratch/animations/12-recap-advantage.html","description":"Recap 优势标签 · RL 后训练：Recap，告诉模型\"这段做得比平时好\"：《VLA 从零到 π0》第 12 章 · RL 后训练：Recap，告诉模型\"这段做得比平时好\"的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。","learningResourceType":"interactive simulation","inLanguage":"zh-CN","isPartOf":{"@id":"https://wikieden.github.io/vla-from-scratch/#book"},"author":{"@id":"https://wikieden.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"VLA 从零到 π0","item":"https://wikieden.github.io/vla-from-scratch/"},{"@type":"ListItem","position":3,"name":"动画","item":"https://wikieden.github.io/vla-from-scratch/animations/"},{"@type":"ListItem","position":4,"name":"Recap 优势标签 · RL 后训练：Recap，告诉模型\"这段做得比平时好\""}]}]}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recap 优势标签 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot; · VLA 从零到 π0</title><link rel="stylesheet" href="anim.css"></head>
 <body><main>
 <h1>第 12 章 · Recap：给每段动作贴"比平时好 / 差"的标签</h1>
 <p class="sub">配套讲义：<a href="../lessons/12-rl-recap.html">第 12 章 · RL 后训练：Recap，告诉模型&quot;这段做得比平时好&quot;</a>。依据 π*0.6 <code>pistar06-recap-2511.14759.txt</code> 第 105–114 行（优势）、第 383–402 行（奖励：每步 −1）、第 326–335 行（"Advantage: positive" 文字输入）、第 437 行（门槛 = 30% 分位数）。这一局的数据是编的。</p>

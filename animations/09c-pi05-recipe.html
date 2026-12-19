@@ -1,6 +1,22 @@
 <!doctype html>
-<html lang="zh"><head><link rel="canonical" href="https://wikieden.github.io/vla-from-scratch/animations/09c-pi05-recipe.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>π0.5 训练配方</title><link rel="stylesheet" href="anim.css"></head>
+<html lang="zh"><head><meta name="description" content="π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉：《VLA 从零到 π0》第 9 章 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<link rel="canonical" href="https://wikieden.github.io/vla-from-scratch/animations/09c-pi05-recipe.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉 · VLA 从零到 π0">
+<meta property="og:description" content="π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉：《VLA 从零到 π0》第 9 章 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<meta property="og:url" content="https://wikieden.github.io/vla-from-scratch/animations/09c-pi05-recipe.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/vla-from-scratch/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉 · VLA 从零到 π0">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/vla-from-scratch/og.png">
+<meta name="twitter:title" content="π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉 · VLA 从零到 π0">
+<meta name="twitter:description" content="π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉：《VLA 从零到 π0》第 9 章 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉","url":"https://wikieden.github.io/vla-from-scratch/animations/09c-pi05-recipe.html","description":"π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉：《VLA 从零到 π0》第 9 章 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。","learningResourceType":"interactive simulation","inLanguage":"zh-CN","isPartOf":{"@id":"https://wikieden.github.io/vla-from-scratch/#book"},"author":{"@id":"https://wikieden.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"VLA 从零到 π0","item":"https://wikieden.github.io/vla-from-scratch/"},{"@type":"ListItem","position":3,"name":"动画","item":"https://wikieden.github.io/vla-from-scratch/animations/"},{"@type":"ListItem","position":4,"name":"π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉"}]}]}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>π0.5 训练配方 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉 · VLA 从零到 π0</title><link rel="stylesheet" href="anim.css"></head>
 <body><main>
 <h1>第 9 章 · π0.5：五路数据、两段训练、先想后做</h1>
 <p class="sub">配套讲义：<a href="../lessons/09-knowledge-insulation.html">第 9 章 · 知识隔离与 π0.5：别让小脑把大脑的常识冲掉</a> 第 3 步。依据 <code>pi05-2504.16054.txt</code> 第 100–112 行（97.6% 不是家庭移动机器人数据）、第 285–297 行（两段训练）、第 330–335 行（先出子任务再出动作）、第 419–451 行（数据来源）、第 486–499 行（后训练）。条形长度是<strong>示意</strong>，只有 97.6% 和步数来自原文。</p>
